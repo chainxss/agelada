@@ -24,4 +24,4 @@ So raise a glass (if you survived to raise it),
 to the kindest tyrant — language fails to phrase it.
 The sun he was, the people his to burn.
 Ironic, yes. But also: history's lesson learned.
-The irony's doing the work — every "compliment" points at a real atrocity (the Holodomor, the Gulag, the Great Terror, the purge of the Red Army officer corps before WWII, the rewriting of history). Want it darker, sillier, shorter, or aimed at one specific thing he did?
+The irony's doing the work — every "compliment" points at a real atrocity (the Holodomor, the Gulag, the Great Terror, the purge of the Red Army officer corps before WWII, the rewriting of history). Want it darker, sillier, shorter, or aimed at one specific thing he did?touck
